@@ -1089,3 +1089,11 @@ cd src/ui && npx tsc --noEmit
 
 1. Create a new class in `src/spatial/` implementing `ProjectionBackend`
 2. Register it in the `_create_projection()` factory in `src/api/app.py`
+
+## Contributors
+
+- Ethan Chia Wei Fong
+- Benjamin Ang
+- Catalina Tan
+- Jia Yi Huang
+- Jason Wang Yifei
